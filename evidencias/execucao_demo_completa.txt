@@ -1,0 +1,387 @@
+
+    ╔══════════════════════════════════════════════════════════════╗
+    ║                                                            ║
+    ║     ██████╗ ██╗   ██╗██████╗  ██████╗ ███████╗             ║
+    ║     ██╔══██╗╚██╗ ██╔╝██╔══██╗██╔═══██╗██╔════╝            ║
+    ║     ██████╔╝ ╚████╔╝ ██████╔╝██║   ██║███████╗            ║
+    ║     ██╔═══╝   ╚██╔╝  ██╔══██╗██║   ██║╚════██║            ║
+    ║     ██║        ██║   ██║  ██║╚██████╔╝███████║             ║
+    ║     ╚═╝        ╚═╝   ╚═╝  ╚═╝ ╚═════╝╚══════╝             ║
+    ║                                                            ║
+    ║              V I S I O N                                   ║
+    ║     Sistema de Detecção de Incêndios Florestais            ║
+    ║          Estado de São Paulo — Brasil                       ║
+    ║                                                            ║
+    ║     FIAP — Global Solution 2026                            ║
+    ║     Gabriel Galerani (RM 557421)                           ║
+    ║     Leonardo Taschin  (RM 554583)                          ║
+    ║     Gustavo Alves     (RM 557876)                          ║
+    ║                                                            ║
+    ╚══════════════════════════════════════════════════════════════╝
+
+
+    ┌──────────────────────────────────────────┐
+    │          📋 MENU PRINCIPAL               │
+    ├──────────────────────────────────────────┤
+    │  1 │ 🔥 Executar Ciclo de Monitoramento │
+    │  2 │ 📍 Painel de Focos Ativos          │
+    │  3 │ 🚁 Status da Frota de Drones       │
+    │  4 │ 📡 Leituras dos Sensores IoT       │
+    │  5 │ 🛰️  Status dos Satélites            │
+    │  6 │ 🔐 Demo Criptografia (Ciber)       │
+    │  7 │ 📋 Visualizar Audit Log            │
+    │  8 │ 🎯 Demo Completa (Todas funções)   │
+    │  0 │ 🚪 Sair                            │
+    └──────────────────────────────────────────┘
+    ➤ Escolha uma opção: 
+    ╔══════════════════════════════════════════════════════════════╗
+    ║                                                            ║
+    ║     ██████╗ ██╗   ██╗██████╗  ██████╗ ███████╗             ║
+    ║     ██╔══██╗╚██╗ ██╔╝██╔══██╗██╔═══██╗██╔════╝            ║
+    ║     ██████╔╝ ╚████╔╝ ██████╔╝██║   ██║███████╗            ║
+    ║     ██╔═══╝   ╚██╔╝  ██╔══██╗██║   ██║╚════██║            ║
+    ║     ██║        ██║   ██║  ██║╚██████╔╝███████║             ║
+    ║     ╚═╝        ╚═╝   ╚═╝  ╚═╝ ╚═════╝╚══════╝             ║
+    ║                                                            ║
+    ║              V I S I O N                                   ║
+    ║     Sistema de Detecção de Incêndios Florestais            ║
+    ║          Estado de São Paulo — Brasil                       ║
+    ║                                                            ║
+    ║     FIAP — Global Solution 2026                            ║
+    ║     Gabriel Galerani (RM 557421)                           ║
+    ║     Leonardo Taschin  (RM 554583)                          ║
+    ║     Gustavo Alves     (RM 557876)                          ║
+    ║                                                            ║
+    ╚══════════════════════════════════════════════════════════════╝
+
+    ══════════════════════════════════════════════
+    ║  🎯 DEMONSTRAÇÃO COMPLETA DO SISTEMA      ║
+    ══════════════════════════════════════════════
+
+    ▶ ETAPA 1/6: Status dos Satélites
+    ──────────────────────────────────────────────
+
+╔══════════════════════════════════════════════════════════════╗
+║            🛰️  STATUS DOS SATÉLITES                         ║
+╠══════════════════════════════════════════════════════════════╣
+║  🟢 MODIS-Terra      | MODIS    | Focos: 0    | Cob: 98% ║
+║  🟢 MODIS-Aqua       | MODIS    | Focos: 0    | Cob: 97% ║
+║  🟢 VIIRS-SNPP       | VIIRS    | Focos: 0    | Cob: 99% ║
+║  🟢 VIIRS-NOAA20     | VIIRS    | Focos: 0    | Cob: 97% ║
+╚══════════════════════════════════════════════════════════════╝
+
+    ▶ ETAPA 2/6: Ciclo de Monitoramento
+    ──────────────────────────────────────────────
+
+╔══════════════════════════════════════════════════════════════╗
+║         🔥  CICLO DE MONITORAMENTO — PYROS VISION          ║
+║         09/06/2026 02:21:09 UTC                         ║
+╠══════════════════════════════════════════════════════════════╣
+║                                                            ║
+║  🔍 Detectando via: NASA FIRMS (Satélite)                 ║
+
+════════════════════════════════════════════════════════════
+⚠️ [02:21:09] Alerta — Foco detectado próximo a São José do Rio Preto (310K) | Fonte: Satelite | (-20,9611, -49,3667)
+════════════════════════════════════════════════════════════
+  🔒 Log criptografado: NTmztI+hNuDZJUoHap+T3Vif/luHOlBpT26Bh3YuiAVFKCfdt7...
+
+════════════════════════════════════════════════════════════
+⚠️ [02:21:09] Alerta — Foco detectado próximo a Presidente Prudente (321K) | Fonte: Satelite | (-22,0211, -51,4951)
+════════════════════════════════════════════════════════════
+  🔒 Log criptografado: NTmztI+hNuDZJUoHap+T3YH8EKOggyubuw4nwmgIoTuVXyzqTe...
+
+════════════════════════════════════════════════════════════
+⚠️ [02:21:09] Alerta — Foco detectado próximo a Bauru (388K) | Fonte: Satelite | (-22,3176, -49,2730)
+════════════════════════════════════════════════════════════
+  🔒 Log criptografado: NTmztI+hNuDZJUoHap+T3eQUzDrngyoMVVgTbFa8ZoOfkQeJVi...
+
+════════════════════════════════════════════════════════════
+⚠️ [02:21:09] Alerta — Foco detectado próximo a São José do Rio Preto (355K) | Fonte: Satelite | (-20,7292, -49,2493)
+════════════════════════════════════════════════════════════
+  🔒 Log criptografado: NTmztI+hNuDZJUoHap+T3TTOK5KwZTxRB6leShAzuVZC5QmTiH...
+
+════════════════════════════════════════════════════════════
+🔍 [02:21:09] Monitorando — Foco detectado próximo a Botucatu (312K) | Fonte: Satelite | (-22,8089, -48,4382)
+════════════════════════════════════════════════════════════
+  🔒 Log criptografado: NTmztI+hNuDZJUoHap+T3Y9smrBU0Bqs3ArfJ/B0goeLI1vqVN...
+
+════════════════════════════════════════════════════════════
+⚠️ [02:21:09] Alerta — Foco detectado próximo a Franca (387K) | Fonte: Satelite | (-20,7373, -47,3863)
+════════════════════════════════════════════════════════════
+  🔒 Log criptografado: NTmztI+hNuDZJUoHap+T3ecZ820/z521toyPSopq4lGr4G3wxK...
+║     ✅ Focos válidos: 6 | Descartados: 0                 ║
+║                                                            ║
+║  🔍 Detectando via: Roboflow IA (Câmera)                  ║
+
+════════════════════════════════════════════════════════════
+⚠️ [02:21:09] Alerta — Foco detectado próximo a Parque Estadual - Presidente Prudente (301K) | Fonte: Camera | (-22,0756, -51,3688)
+════════════════════════════════════════════════════════════
+  🔒 Log criptografado: NTmztI+hNuDZJUoHap+T3U/+SCR2QRPSZ0Qb2VXVPpNs+Auc0H...
+
+════════════════════════════════════════════════════════════
+⚠️ [02:21:09] Alerta — Foco detectado próximo a Fazenda Santa Clara - Ribeirão Preto (378K) | Fonte: Camera | (-21,1870, -47,8090)
+════════════════════════════════════════════════════════════
+  🔒 Log criptografado: NTmztI+hNuDZJUoHap+T3ccd8uoDQJtXXZ1TF1YifCOBoPw5NX...
+
+════════════════════════════════════════════════════════════
+🚨 [02:21:09] Critico — Foco detectado próximo a Parque Estadual - Presidente Prudente (360K) | Fonte: Camera | (-22,0933, -51,4245)
+════════════════════════════════════════════════════════════
+  🔒 Log criptografado: NTmztI+hNuDZJUoHap+T3fyHF34XSu/iQkUHJfE4LoSQqFGwLj...
+  🚨 🚁 Drone PYROS-D03 despachado para Parque Estadual - Presidente Prudente
+║     ✅ Focos válidos: 3 | Descartados: 0                 ║
+║                                                            ║
+╠══════════════════════════════════════════════════════════════╣
+║                   📊 RESUMO DO CICLO                       ║
+╠══════════════════════════════════════════════════════════════╣
+║  🔴 CRÍTICOS:     1                                       ║
+║  🟠 ALERTA:       7                                       ║
+║  🔵 MONITORANDO:  1                                       ║
+║  📍 TOTAL FOCOS:  9                                       ║
+╚══════════════════════════════════════════════════════════════╝
+
+    ▶ ETAPA 3/6: Painel de Focos Ativos
+    ──────────────────────────────────────────────
+
+╔══════════════════════════════════════════════════════════════╗
+║            🔥  PAINEL DE FOCOS ATIVOS                       ║
+╠══════════════════════════════════════════════════════════════╣
+║  ID       | Nível       | Cidade                | Brilho   ║
+╠══════════════════════════════════════════════════════════════╣
+║  E3CA4064 | Critico     | Parque Estadual - P… | 360K     ║
+║  FEDE9D98 | Alerta      | São José do Rio Pre… | 310K     ║
+║  F75320C1 | Alerta      | Presidente Prudente  | 321K     ║
+║  353FD5EC | Alerta      | Bauru                | 388K     ║
+║  C8C9CBAC | Alerta      | São José do Rio Pre… | 355K     ║
+║  56547A90 | Alerta      | Franca               | 387K     ║
+║  967F75D7 | Alerta      | Parque Estadual - P… | 301K     ║
+║  6B0F3E5A | Alerta      | Fazenda Santa Clara… | 378K     ║
+║  37D796A5 | Monitorando | Botucatu             | 312K     ║
+╚══════════════════════════════════════════════════════════════╝
+══════════════════════════════════════════
+RELATÓRIO DE FOCO DE INCÊNDIO
+══════════════════════════════════════════
+ID:              E3CA4064
+Localização:     (-22,0933, -51,4245)
+Cidade:          Parque Estadual - Presidente Prudente (0,5 km)
+Nível de Risco:  Critico
+Brilho:          360 K
+FRP:             0,7 MW
+Confiança:       98%
+Satélite:        CAM-Fire
+Fonte:           Camera
+Detectado em:    09/06/2026 02:21:09 UTC
+Tempo decorrido: agora mesmo
+Ação imediata:   SIM
+══════════════════════════════════════════
+
+    ▶ ETAPA 4/6: Frota de Drones
+    ──────────────────────────────────────────────
+
+╔══════════════════════════════════════════════════════════════╗
+║              🚁  STATUS DA FROTA DE DRONES                  ║
+╠══════════════════════════════════════════════════════════════╣
+║ 🟢 PYROS-D01    | Disponivel   | [█████████░]  95% ║
+║ 🟢 PYROS-D02    | Disponivel   | [████████░░]  88% ║
+║ 🔴 PYROS-D03    | EmMissao     | [██████████] 100% ║
+║    └─ Missão: Foco #E3CA4064 - Parque Estadual - Presidente Prudente ║
+║ 🟢 PYROS-D04    | Disponivel   | [███████░░░]  72% ║
+║ 🟢 PYROS-D05    | Disponivel   | [██████████] 100% ║
+║ 🟢 PYROS-D06    | Disponivel   | [██████░░░░]  65% ║
+║ 🟢 PYROS-D07    | Disponivel   | [█████████░]  90% ║
+║ 🟢 PYROS-D08    | Disponivel   | [████████░░]  80% ║
+╠══════════════════════════════════════════════════════════════╣
+║ Disponíveis: 7 | Em missão: 1 | Manutenção: 0 | Bat.Méd: 86% ║
+╚══════════════════════════════════════════════════════════════╝
+
+    ▶ ETAPA 5/6: Sensores IoT (ESP32)
+    ──────────────────────────────────────────────
+
+╔══════════════════════════════════════════════════════════════╗
+║         📡  LEITURAS DOS SENSORES IoT (ESP32)               ║
+╠══════════════════════════════════════════════════════════════╣
+║  🟢 ESP32-001  | 46,2°C | 69% | MQ2:   53 | Normal    ║
+║  🔴 ESP32-002  | 32,7°C | 36% | MQ2: 2898 | Perigo    ║
+║  🔴 ESP32-003  | 44,4°C | 41% | MQ2: 3942 | Perigo    ║
+║  🟡 ESP32-004  | 33,3°C | 36% | MQ2: 1673 | Atencao   ║
+║  🟡 ESP32-005  | 45,3°C | 44% | MQ2: 2337 | Atencao   ║
+╚══════════════════════════════════════════════════════════════╝
+
+    ▶ ETAPA 6/6: Módulo de Cibersegurança
+    ──────────────────────────────────────────────
+
+╔══════════════════════════════════════════════════════════════╗
+║        🔐  DEMONSTRAÇÃO DE CRIPTOGRAFIA AES-256            ║
+║        Módulo de Cibersegurança — Pyros Vision              ║
+╠══════════════════════════════════════════════════════════════╣
+║                                                            ║
+║  📋 DADO ORIGINAL (texto plano):                           ║
+║  {"device_id":"ESP32-001","temperatura":42.5,"fumaca":320  ║
+║  0,"nivel":"PERIGO","timestamp":"2026-06-09T02:21:09.7209  ║
+║                                                            ║
+║  🔒 DADO CRIPTOGRAFADO (AES-256-CBC + Base64):             ║
+║  O0zSZxakyASBxyFmK4CCQxHYOXk+WX8d23ErtLJuDGKHYN+TNopJQ2QM  ║
+║  o9Jp+27Mfil37WEa0wv2lxZ5bMI51d1S+j/6a6B9jd3nY47aCIPK3XQY  ║
+║  zcSlwMx6NeF9SNsIpb89ilIgDBOhOynJ5k7cn0BGnwTzf+ci+JDWBvf1  ║
+║  sxo=                                                      ║
+║                                                            ║
+║  🔓 DADO DESCRIPTOGRAFADO:                                 ║
+║  {"device_id":"ESP32-001","temperatura":42.5,"fumaca":320  ║
+║  0,"nivel":"PERIGO","timestamp":"2026-06-09T02:21:09.7209  ║
+║                                                            ║
+║  #️⃣ HASH SHA-256 (integridade):                             ║
+║  abb9391593533b0fb1d6093d79077731a4ed79520365f43f5d45a962  ║
+║  655464ef                                                  ║
+║                                                            ║
+║  ✅ Integridade verificada: True                            ║
+║                                                            ║
+╚══════════════════════════════════════════════════════════════╝
+
+
+╔══════════════════════════════════════════════════════════════╗
+║              📋  AUDIT LOG — PYROS VISION                   ║
+║              Módulo de Monitoramento de Logs                 ║
+╠══════════════════════════════════════════════════════════════╣
+║  [2026-06-09T02:21:09.456Z] [ACESSO] [operador_pyros] Te...║
+║  [2026-06-09T02:21:09.480Z] [SISTEMA] [SISTEMA] Pyros Vi...║
+║  [2026-06-09T02:21:09.534Z] [SISTEMA] [SISTEMA] Início d...║
+║  [2026-06-09T02:21:09.548Z] [DETECÇÃO] [SISTEMA] Detecto...║
+║  [2026-06-09T02:21:09.603Z] [DETECÇÃO] [SISTEMA] Detecto...║
+║  [2026-06-09T02:21:09.622Z] [DESPACHO] [SISTEMA] Drone P...║
+║  [2026-06-09T02:21:09.688Z] [SENSOR] [SISTEMA] ESP32-001...║
+║  [2026-06-09T02:21:09.691Z] [SEGURANÇA] [SISTEMA] Operaç...║
+║  [2026-06-09T02:21:09.694Z] [SENSOR] [SISTEMA] ESP32-002...║
+║  [2026-06-09T02:21:09.697Z] [SEGURANÇA] [SISTEMA] Operaç...║
+║  [2026-06-09T02:21:09.700Z] [SENSOR] [SISTEMA] ESP32-003...║
+║  [2026-06-09T02:21:09.703Z] [SEGURANÇA] [SISTEMA] Operaç...║
+║  [2026-06-09T02:21:09.706Z] [SENSOR] [SISTEMA] ESP32-004...║
+║  [2026-06-09T02:21:09.709Z] [SEGURANÇA] [SISTEMA] Operaç...║
+║  [2026-06-09T02:21:09.712Z] [SENSOR] [SISTEMA] ESP32-005...║
+║  [2026-06-09T02:21:09.715Z] [SEGURANÇA] [SISTEMA] Operaç...║
+║  [2026-06-09T02:21:09.725Z] [SEGURANÇA] [SISTEMA] Operaç...║
+╠══════════════════════════════════════════════════════════════╣
+║  Total de registros: 17                                   ║
+║  Arquivo: audit_log.txt                                    ║
+╚══════════════════════════════════════════════════════════════╝
+
+    ✅ DEMONSTRAÇÃO COMPLETA FINALIZADA COM SUCESSO!
+    Todas as funcionalidades foram executadas.
+
+
+    ┌──────────────────────────────────────────┐
+    │          📋 MENU PRINCIPAL               │
+    ├──────────────────────────────────────────┤
+    │  1 │ 🔥 Executar Ciclo de Monitoramento │
+    │  2 │ 📍 Painel de Focos Ativos          │
+    │  3 │ 🚁 Status da Frota de Drones       │
+    │  4 │ 📡 Leituras dos Sensores IoT       │
+    │  5 │ 🛰️  Status dos Satélites            │
+    │  6 │ 🔐 Demo Criptografia (Ciber)       │
+    │  7 │ 📋 Visualizar Audit Log            │
+    │  8 │ 🎯 Demo Completa (Todas funções)   │
+    │  0 │ 🚪 Sair                            │
+    └──────────────────────────────────────────┘
+    ➤ Escolha uma opção: 
+  ❌ Opção inválida. Tente novamente.
+
+
+    ┌──────────────────────────────────────────┐
+    │          📋 MENU PRINCIPAL               │
+    ├──────────────────────────────────────────┤
+    │  1 │ 🔥 Executar Ciclo de Monitoramento │
+    │  2 │ 📍 Painel de Focos Ativos          │
+    │  3 │ 🚁 Status da Frota de Drones       │
+    │  4 │ 📡 Leituras dos Sensores IoT       │
+    │  5 │ 🛰️  Status dos Satélites            │
+    │  6 │ 🔐 Demo Criptografia (Ciber)       │
+    │  7 │ 📋 Visualizar Audit Log            │
+    │  8 │ 🎯 Demo Completa (Todas funções)   │
+    │  0 │ 🚪 Sair                            │
+    └──────────────────────────────────────────┘
+    ➤ Escolha uma opção: 
+  ❌ Opção inválida. Tente novamente.
+
+
+    ┌──────────────────────────────────────────┐
+    │          📋 MENU PRINCIPAL               │
+    ├──────────────────────────────────────────┤
+    │  1 │ 🔥 Executar Ciclo de Monitoramento │
+    │  2 │ 📍 Painel de Focos Ativos          │
+    │  3 │ 🚁 Status da Frota de Drones       │
+    │  4 │ 📡 Leituras dos Sensores IoT       │
+    │  5 │ 🛰️  Status dos Satélites            │
+    │  6 │ 🔐 Demo Criptografia (Ciber)       │
+    │  7 │ 📋 Visualizar Audit Log            │
+    │  8 │ 🎯 Demo Completa (Todas funções)   │
+    │  0 │ 🚪 Sair                            │
+    └──────────────────────────────────────────┘
+    ➤ Escolha uma opção: 
+  ❌ Opção inválida. Tente novamente.
+
+
+    ┌──────────────────────────────────────────┐
+    │          📋 MENU PRINCIPAL               │
+    ├──────────────────────────────────────────┤
+    │  1 │ 🔥 Executar Ciclo de Monitoramento │
+    │  2 │ 📍 Painel de Focos Ativos          │
+    │  3 │ 🚁 Status da Frota de Drones       │
+    │  4 │ 📡 Leituras dos Sensores IoT       │
+    │  5 │ 🛰️  Status dos Satélites            │
+    │  6 │ 🔐 Demo Criptografia (Ciber)       │
+    │  7 │ 📋 Visualizar Audit Log            │
+    │  8 │ 🎯 Demo Completa (Todas funções)   │
+    │  0 │ 🚪 Sair                            │
+    └──────────────────────────────────────────┘
+    ➤ Escolha uma opção: 
+  ❌ Opção inválida. Tente novamente.
+
+
+    ┌──────────────────────────────────────────┐
+    │          📋 MENU PRINCIPAL               │
+    ├──────────────────────────────────────────┤
+    │  1 │ 🔥 Executar Ciclo de Monitoramento │
+    │  2 │ 📍 Painel de Focos Ativos          │
+    │  3 │ 🚁 Status da Frota de Drones       │
+    │  4 │ 📡 Leituras dos Sensores IoT       │
+    │  5 │ 🛰️  Status dos Satélites            │
+    │  6 │ 🔐 Demo Criptografia (Ciber)       │
+    │  7 │ 📋 Visualizar Audit Log            │
+    │  8 │ 🎯 Demo Completa (Todas funções)   │
+    │  0 │ 🚪 Sair                            │
+    └──────────────────────────────────────────┘
+    ➤ Escolha uma opção: 
+  ❌ Opção inválida. Tente novamente.
+
+
+    ┌──────────────────────────────────────────┐
+    │          📋 MENU PRINCIPAL               │
+    ├──────────────────────────────────────────┤
+    │  1 │ 🔥 Executar Ciclo de Monitoramento │
+    │  2 │ 📍 Painel de Focos Ativos          │
+    │  3 │ 🚁 Status da Frota de Drones       │
+    │  4 │ 📡 Leituras dos Sensores IoT       │
+    │  5 │ 🛰️  Status dos Satélites            │
+    │  6 │ 🔐 Demo Criptografia (Ciber)       │
+    │  7 │ 📋 Visualizar Audit Log            │
+    │  8 │ 🎯 Demo Completa (Todas funções)   │
+    │  0 │ 🚪 Sair                            │
+    └──────────────────────────────────────────┘
+    ➤ Escolha uma opção: 
+  ❌ Opção inválida. Tente novamente.
+
+
+    ┌──────────────────────────────────────────┐
+    │          📋 MENU PRINCIPAL               │
+    ├──────────────────────────────────────────┤
+    │  1 │ 🔥 Executar Ciclo de Monitoramento │
+    │  2 │ 📍 Painel de Focos Ativos          │
+    │  3 │ 🚁 Status da Frota de Drones       │
+    │  4 │ 📡 Leituras dos Sensores IoT       │
+    │  5 │ 🛰️  Status dos Satélites            │
+    │  6 │ 🔐 Demo Criptografia (Ciber)       │
+    │  7 │ 📋 Visualizar Audit Log            │
+    │  8 │ 🎯 Demo Completa (Todas funções)   │
+    │  0 │ 🚪 Sair                            │
+    └──────────────────────────────────────────┘
+    ➤ Escolha uma opção: 
+  👋 Sistema Pyros Vision encerrado. Até a próxima!
+
