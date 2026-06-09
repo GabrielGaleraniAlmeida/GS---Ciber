@@ -134,12 +134,3 @@ No menu interativo:
 
 ---
 
-## 📊 Mapeamento de Requisitos da Atividade
-
-| Requisito | Pontos | Onde Encontrar |
-|---|---|---|
-| **Identificação de Riscos** | 25 | `documento_tecnico.md` — Seção 1 (STRIDE com 5 ativos) |
-| **Controles de Segurança** | 25 | `documento_tecnico.md` — Seção 2 (4 controles + diagrama Mermaid) |
-| **Implementação Prática** | 30 | `implementacao/` (código) + `evidencias/` (prints e logs) |
-| **Integração GS e ODS** | 10 | `documento_tecnico.md` — Seção 4 (ODS 13 e 15) |
-| **Organização e Clareza** | 10 | Estrutura organizada do repositório + README detalhado |
